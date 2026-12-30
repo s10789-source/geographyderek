@@ -5204,7 +5204,7 @@ export const QUESTIONS = [
     "skill": "Map & Fieldwork Skills",
     "stem": "Answer 2015 HKDSE Question 8 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2015/q08.webp",
+      "img/papers/2015/q08.webp?v=4",
       "img/papers/2015/map.webp"
     ],
     "options": {
@@ -7770,7 +7770,7 @@ export const QUESTIONS = [
     "skill": "Map & Fieldwork Skills",
     "stem": "Answer 2012 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2012/q02.webp",
+      "img/papers/2012/q02.webp?v=4",
       "img/papers/2012/map.webp"
     ],
     "options": {
@@ -8104,7 +8104,7 @@ export const QUESTIONS = [
     "skill": "Location & Decision-making",
     "stem": "Answer 2012 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/q17.webp"
+      "img/papers/2012/q17.webp?v=4"
     ],
     "options": {
       "A": "A",

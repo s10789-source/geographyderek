@@ -1,11 +1,11 @@
 import "./theme.js?v=2";
 import { renderChrome, updateChrome } from "./chrome.js?v=2";
 import { setRefSheetVisible } from "./reference.js?v=2";
-import { renderHome } from "./home.js?v=3";
+import { renderHome } from "./home.js?v=4";
 import { renderPapers } from "./papers.js?v=2";
-import { renderPractise } from "./quiz.js?v=3";
+import { renderPractise } from "./quiz.js?v=4";
 import { renderExplain } from "./explain.js?v=2";
-import { renderHistory } from "./history.js?v=3";
+import { renderHistory } from "./history.js?v=4";
 import { el } from "./ui.js?v=2";
 
 const app = document.getElementById("app");

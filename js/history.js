@@ -1,9 +1,9 @@
 import { el, icon, fmtDate, toast } from "./ui.js?v=2";
 import { loadState, getMistakeIds, getStatsByIssue, resetAllData } from "./store.js?v=2";
-import { QUESTIONS } from "./data/questions.js?v=3";
+import { QUESTIONS } from "./data/questions.js?v=4";
 import { EXPLAIN_CARDS } from "./data/explain.js?v=2";
 import { ISSUE_MAP } from "./syllabus.js?v=2";
-import { renderQuestionCard } from "./quiz.js?v=3";
+import { renderQuestionCard } from "./quiz.js?v=4";
 import { updateChrome } from "./chrome.js?v=2";
 
 export function renderHistory(root, reviewId) {
