@@ -1,0 +1,28 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary / local working files
+*.log
+*.tmp
+*.bak
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Raw source PDFs (do not commit copyrighted full PDFs)
+*.pdf
