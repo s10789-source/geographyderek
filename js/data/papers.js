@@ -712,6 +712,12 @@ export const LEVEL5_EXEMPLARS = [
     title: "2025 HKDSE Geography Level 5 Exemplar",
     url: "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2025-Sample-geog-Level5-E-T817.pdf",
     archiveUrl: "https://www.hkeaa.edu.hk/en/HKDSE/assessment/subject_information/category_a_subjects/geog/sp/2025.html"
+  },
+  {
+    year: "2026",
+    title: "2026 HKDSE Geography Level 5 Exemplar",
+    url: "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2026-Sample-geog-Level5-E-73GH.pdf",
+    archiveUrl: "https://www.hkeaa.edu.hk/en/HKDSE/assessment/subject_information/category_a_subjects/geog/sp/2026.html"
   }
 ];
 
