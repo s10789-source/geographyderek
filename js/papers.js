@@ -1,5 +1,5 @@
 import { el, icon, fmtSize, toast } from "./ui.js?v=2";
-import { PAPER_SETS, OFFICIAL_REFS } from "./data/papers.js?v=2";
+import { PAPER_SETS, LEVEL5_EXEMPLARS, OFFICIAL_REFS } from "./data/papers.js?v=3";
 
 let state = {
   lang: "eng",      // "eng" | "chi" | "both"
@@ -207,6 +207,28 @@ export function renderPapers(root) {
     }) : el("tr", {}, el("td", { colspan: 4, class: "muted" }, "No matching past paper sets found."))),
   ]);
 
+  // HKEAA Level 5 candidate-response exemplars, grouped by exam year.
+  const level5Section = el("section", { class: "panel" }, [
+    el("div", { class: "panelhead" }, [
+      el("h2", {}, [icon("checklist"), " Level 5 Exemplars by Year (2012–2025)"]),
+    ]),
+    el("p", { class: "muted", style: "margin:0 0 .7rem;font-size:.9rem;" },
+      "Direct HKEAA Level 5 candidate-response PDFs are verified for 2021–2025. No official public exemplar link could be verified for 2012–2020, so those years are clearly marked instead of linking unofficial copies."
+    ),
+    el("div", { class: "scroll", style: "margin-bottom:0;" }, el("table", { class: "grid" }, [
+      el("thead", {}, el("tr", {}, [el("th", {}, "Exam Year"), el("th", {}, "Official HKEAA Resource")])),
+      el("tbody", {}, LEVEL5_EXEMPLARS.map((item) => el("tr", {}, [
+        el("td", { style: "font-weight:600;" }, `${item.year} HKDSE Geography`),
+        el("td", {}, item.url
+          ? el("div", { class: "pp-links" }, [
+              el("a", { href: item.url, target: "_blank", rel: "noopener", class: "pp-btn ans", title: item.title }, [icon("external-link"), "Level 5 Exemplar (PDF)"]),
+              el("a", { href: item.archiveUrl, target: "_blank", rel: "noopener", class: "pp-btn", title: `HKEAA ${item.year} Geography sample-performance archive entry` }, [icon("external-link"), "HKEAA archive entry"]),
+            ])
+          : el("span", { class: "muted", style: "font-size:.85rem;" }, "No official public link verified")),
+      ]))),
+    ])),
+  ]);
+
   // Official Syllabus & External Index section
   const refSection = el("section", { class: "panel" }, [
     el("div", { class: "panelhead" }, [
@@ -226,6 +248,7 @@ export function renderPapers(root) {
   const nodes = [head, controls];
   if (checkerNode) nodes.push(checkerNode);
   nodes.push(el("div", { class: "scroll" }, table));
+  nodes.push(level5Section);
   nodes.push(refSection);
   root.replaceChildren(...nodes);
 }

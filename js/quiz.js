@@ -1,6 +1,6 @@
 import { el, icon, toast } from "./ui.js?v=2";
 import { QUESTIONS } from "./data/questions.js?v=4";
-import { PAPER_SETS } from "./data/papers.js?v=2";
+import { PAPER_SETS } from "./data/papers.js?v=3";
 import { ALL_ISSUES, ISSUE_MAP } from "./syllabus.js?v=2";
 import { loadState, addAttempt, getMistakeIds, toggleLike } from "./store.js?v=2";
 import { updateChrome } from "./chrome.js?v=2";

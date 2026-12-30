@@ -6,7 +6,7 @@ export const PAPER_SETS = [
     "id": "2025",
     "title": "2025 HKDSE",
     "zhTitle": "2025 文憑試",
-    "note": "Official HKEAA framework, Level 5 exemplar & exam statistics linked below + full MC Answer Key Checker.",
+    "note": "Official HKEAA framework and exam statistics linked below; Level 5 exemplar is listed in the yearly section + full MC Answer Key Checker.",
     "format": "20 MC",
     "eng": [
       {
@@ -14,12 +14,6 @@ export const PAPER_SETS = [
         "kind": "paper",
         "size": 0,
         "url": "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2025hkdse-e-geog.pdf"
-      },
-      {
-        "label": "Level 5 Exemplar (HKEAA)",
-        "kind": "ans",
-        "size": 0,
-        "url": "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2025-Sample-geog-Level5-E-T817.pdf"
       },
       {
         "label": "Exam Statistics Report",
@@ -58,15 +52,9 @@ export const PAPER_SETS = [
     "id": "2024",
     "title": "2024 HKDSE",
     "zhTitle": "2024 文憑試",
-    "note": "Official HKEAA Level 5 exemplar linked below + MC Answer Key Checker (source 2024 PDF scan had clipped margins, so image MC is omitted).",
+    "note": "Official HKEAA Level 5 exemplar is listed in the yearly section + MC Answer Key Checker (source 2024 PDF scan had clipped margins, so image MC is omitted).",
     "format": "20 MC",
     "eng": [
-      {
-        "label": "Level 5 Exemplar (HKEAA)",
-        "kind": "ans",
-        "size": 0,
-        "url": "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2024-Sample-geog-Level5-E-197S.pdf"
-      },
       {
         "label": "Assessment Framework (HKEAA)",
         "kind": "paper",
@@ -137,16 +125,9 @@ export const PAPER_SETS = [
     "id": "2022",
     "title": "2022 HKDSE",
     "zhTitle": "2022 文憑試",
-    "note": "Full 20 MC + color Map Extract built into Practise tab + official HKEAA Level 5 exemplar linked below.",
+    "note": "Full 20 MC + color Map Extract built into Practise tab; official HKEAA Level 5 exemplar is listed in the yearly section.",
     "format": "20 MC",
-    "eng": [
-      {
-        "label": "Level 5 Exemplar (HKEAA)",
-        "kind": "ans",
-        "size": 0,
-        "url": "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2022-Sample-geog-Level5-E.pdf"
-      }
-    ],
+    "eng": [],
     "chi": [],
     "mcKey": [
       "C",
@@ -687,6 +668,50 @@ export const PAPER_SETS = [
     "mcKey": null,
     "inPractice": true,
     "hasMap": false
+  }
+];
+
+// Direct HKEAA Level 5 candidate-response exemplars verified against the official yearly archive.
+// Blank URLs mean no official public link was verified for that year; no third-party mirrors are included.
+export const LEVEL5_EXEMPLARS = [
+  { year: "2012", title: "No official public Level 5 exemplar link verified", url: "", archiveUrl: "" },
+  { year: "2013", title: "No official public Level 5 exemplar link verified", url: "", archiveUrl: "" },
+  { year: "2014", title: "No official public Level 5 exemplar link verified", url: "", archiveUrl: "" },
+  { year: "2015", title: "No official public Level 5 exemplar link verified", url: "", archiveUrl: "" },
+  { year: "2016", title: "No official public Level 5 exemplar link verified", url: "", archiveUrl: "" },
+  { year: "2017", title: "No official public Level 5 exemplar link verified", url: "", archiveUrl: "" },
+  { year: "2018", title: "No official public Level 5 exemplar link verified", url: "", archiveUrl: "" },
+  { year: "2019", title: "No official public Level 5 exemplar link verified", url: "", archiveUrl: "" },
+  { year: "2020", title: "No official public Level 5 exemplar link verified", url: "", archiveUrl: "" },
+  {
+    year: "2021",
+    title: "2021 HKDSE Geography Paper 1 Level 5 Exemplar 1",
+    url: "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2021-Sample-geog-Level5-E.pdf",
+    archiveUrl: "https://www.hkeaa.edu.hk/en/HKDSE/assessment/subject_information/category_a_subjects/geog/sp/2021.html"
+  },
+  {
+    year: "2022",
+    title: "2022 HKDSE Geography Level 5 Exemplar",
+    url: "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2022-Sample-geog-Level5-E.pdf",
+    archiveUrl: "https://www.hkeaa.edu.hk/en/HKDSE/assessment/subject_information/category_a_subjects/geog/sp/2022.html"
+  },
+  {
+    year: "2023",
+    title: "2023 HKDSE Geography Level 5 Exemplar",
+    url: "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2023-Sample-geog-Level5-E-9334.pdf",
+    archiveUrl: "https://www.hkeaa.edu.hk/en/HKDSE/assessment/subject_information/category_a_subjects/geog/sp/2023.html"
+  },
+  {
+    year: "2024",
+    title: "2024 HKDSE Geography Level 5 Exemplar",
+    url: "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2024-Sample-geog-Level5-E-197S.pdf",
+    archiveUrl: "https://www.hkeaa.edu.hk/en/HKDSE/assessment/subject_information/category_a_subjects/geog/sp/2024.html"
+  },
+  {
+    year: "2025",
+    title: "2025 HKDSE Geography Level 5 Exemplar",
+    url: "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information/geog/2025-Sample-geog-Level5-E-T817.pdf",
+    archiveUrl: "https://www.hkeaa.edu.hk/en/HKDSE/assessment/subject_information/category_a_subjects/geog/sp/2025.html"
   }
 ];
 
