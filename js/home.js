@@ -1,7 +1,7 @@
 import { el, icon, hkToday } from "./ui.js?v=2";
 import { loadState, getMistakeIds } from "./store.js?v=2";
 import { PAPER_SETS } from "./data/papers.js?v=2";
-import { QUESTIONS } from "./data/questions.js?v=2";
+import { QUESTIONS } from "./data/questions.js?v=3";
 import { EXPLAIN_CARDS } from "./data/explain.js?v=2";
 import { SYLLABUS } from "./syllabus.js?v=2";
 

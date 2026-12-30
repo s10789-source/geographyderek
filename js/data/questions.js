@@ -1,6 +1,7 @@
 // Verified HKDSE Geography MC Question Bank (407 questions total)
 // - 380 official 2012–2023 Paper 1 Section A MC questions (from user's Google Drive 'DSE geog' archive)
-//   with 146 crisp exam page WebP images + 11 full-color topographic Map Extracts (2012–2019, 2021–2023)
+//   individually cropped into 380 crisp WebP images (shared stimuli & cross-page figures stitched in)
+//   + 11 full-color topographic Map Extracts (2012–2019, 2021–2023)
 // - 27 verbatim Sample Paper text MC questions with full worked explanations & why-not notes
 // Answer keys verified against official HKEAA Marking Schemes (2012, 2014, 2016, 2018–2023) & HOKSI keys (2013, 2015, 2017).
 // Official candidate % correct rates included for 2014, 2018, 2019, 2020, 2021, 2022, and 2023.
@@ -12,9 +13,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2023 HKDSE Paper 1 Section A page below (refer to the attached 2023 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2023/p01.webp",
+      "img/papers/2023/q01.webp",
       "img/papers/2023/map.webp"
     ],
     "options": {
@@ -24,7 +25,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (64% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (64% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 64
@@ -36,9 +37,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2023 HKDSE Paper 1 Section A page below (refer to the attached 2023 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2023/p01.webp",
+      "img/papers/2023/q02.webp",
       "img/papers/2023/map.webp"
     ],
     "options": {
@@ -48,7 +49,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (26% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (26% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 26
@@ -60,9 +61,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2023 HKDSE Paper 1 Section A page below (refer to the attached 2023 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2023/p01.webp",
+      "img/papers/2023/q03.webp",
       "img/papers/2023/map.webp"
     ],
     "options": {
@@ -72,7 +73,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (50% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (50% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 50
@@ -84,9 +85,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2023 HKDSE Paper 1 Section A page below (refer to the attached 2023 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2023/p01.webp",
+      "img/papers/2023/q04.webp",
       "img/papers/2023/map.webp"
     ],
     "options": {
@@ -96,7 +97,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 74
@@ -108,9 +109,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2023 HKDSE Paper 1 Section A page below (refer to the attached 2023 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2023/p01.webp",
+      "img/papers/2023/q05.webp",
       "img/papers/2023/map.webp"
     ],
     "options": {
@@ -120,7 +121,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (38% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (38% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 38
@@ -132,9 +133,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2023 HKDSE Paper 1 Section A page below (refer to the attached 2023 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 6 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2023/p02.webp",
+      "img/papers/2023/q06.webp",
       "img/papers/2023/map.webp"
     ],
     "options": {
@@ -144,7 +145,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (42% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (42% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 42
@@ -156,9 +157,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q7",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 7 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 7 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p02.webp"
+      "img/papers/2023/q07.webp"
     ],
     "options": {
       "A": "A",
@@ -167,7 +168,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (39% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (39% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 39
@@ -179,9 +180,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q8",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 8 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 8 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p02.webp"
+      "img/papers/2023/q08.webp"
     ],
     "options": {
       "A": "A",
@@ -190,7 +191,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 77
@@ -202,9 +203,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q9",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 9 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p03.webp"
+      "img/papers/2023/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -213,7 +214,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (46% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (46% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 46
@@ -225,9 +226,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q10",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 10 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p03.webp"
+      "img/papers/2023/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -236,7 +237,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (59% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (59% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 59
@@ -248,9 +249,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q11",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 11 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 11 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p03.webp"
+      "img/papers/2023/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -259,7 +260,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (53% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (53% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 53
@@ -271,9 +272,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q12",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 12 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 12 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p04.webp"
+      "img/papers/2023/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -282,7 +283,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (61% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (61% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 61
@@ -294,9 +295,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q13",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 13 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p04.webp"
+      "img/papers/2023/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -305,7 +306,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (73% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (73% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 73
@@ -317,9 +318,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q14",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 14 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p05.webp"
+      "img/papers/2023/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -328,7 +329,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (64% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (64% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 64
@@ -340,9 +341,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q15",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 15 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p05.webp"
+      "img/papers/2023/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -351,7 +352,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (68% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (68% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 68
@@ -363,9 +364,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q16",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 16 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p05.webp"
+      "img/papers/2023/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -374,7 +375,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (82% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (82% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 82
@@ -386,9 +387,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q17",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 17 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p06.webp"
+      "img/papers/2023/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -397,7 +398,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (76% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (76% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 76
@@ -409,9 +410,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q18",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 18 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 18 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p06.webp"
+      "img/papers/2023/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -420,7 +421,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (76% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (76% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 76
@@ -432,9 +433,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q19",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 19 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 19 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p06.webp"
+      "img/papers/2023/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -443,7 +444,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (68% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (68% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 68
@@ -455,9 +456,9 @@ export const QUESTIONS = [
     "source": "2023 HKDSE · P1 Sec A Q20",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 20 on the 2023 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2023 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2023/p07.webp"
+      "img/papers/2023/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -466,7 +467,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (94% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (94% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 94
@@ -478,9 +479,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2022 HKDSE Paper 1 Section A page below (refer to the attached 2022 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2022/p01.webp",
+      "img/papers/2022/q01.webp",
       "img/papers/2022/map.webp"
     ],
     "options": {
@@ -490,7 +491,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (57% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (57% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 57
@@ -502,9 +503,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2022 HKDSE Paper 1 Section A page below (refer to the attached 2022 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2022/p01.webp",
+      "img/papers/2022/q02.webp",
       "img/papers/2022/map.webp"
     ],
     "options": {
@@ -514,7 +515,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (51% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (51% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 51
@@ -526,9 +527,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2022 HKDSE Paper 1 Section A page below (refer to the attached 2022 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2022/p01.webp",
+      "img/papers/2022/q03.webp",
       "img/papers/2022/map.webp"
     ],
     "options": {
@@ -538,7 +539,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (50% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (50% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 50
@@ -550,9 +551,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2022 HKDSE Paper 1 Section A page below (refer to the attached 2022 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2022/p02.webp",
+      "img/papers/2022/q04.webp",
       "img/papers/2022/map.webp"
     ],
     "options": {
@@ -562,7 +563,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (66% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (66% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 66
@@ -574,9 +575,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2022 HKDSE Paper 1 Section A page below (refer to the attached 2022 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2022/p02.webp",
+      "img/papers/2022/q05.webp",
       "img/papers/2022/map.webp"
     ],
     "options": {
@@ -586,7 +587,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (47% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (47% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 47
@@ -598,9 +599,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2022 HKDSE Paper 1 Section A page below (refer to the attached 2022 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 6 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2022/p02.webp",
+      "img/papers/2022/q06.webp",
       "img/papers/2022/map.webp"
     ],
     "options": {
@@ -610,7 +611,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (62% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (62% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 62
@@ -622,9 +623,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q7",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 7 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 7 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p03.webp"
+      "img/papers/2022/q07.webp"
     ],
     "options": {
       "A": "A",
@@ -633,7 +634,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (55% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (55% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 55
@@ -645,9 +646,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q8",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 8 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 8 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p03.webp"
+      "img/papers/2022/q08.webp"
     ],
     "options": {
       "A": "A",
@@ -656,7 +657,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (62% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (62% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 62
@@ -668,9 +669,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q9",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 9 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p04.webp"
+      "img/papers/2022/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -679,7 +680,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (54% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (54% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 54
@@ -691,9 +692,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q10",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 10 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p04.webp"
+      "img/papers/2022/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -702,7 +703,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (47% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (47% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 47
@@ -714,9 +715,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q11",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 11 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 11 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p05.webp"
+      "img/papers/2022/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -725,7 +726,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (31% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (31% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 31
@@ -737,9 +738,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q12",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 12 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 12 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p05.webp"
+      "img/papers/2022/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -748,7 +749,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (68% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (68% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 68
@@ -760,9 +761,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q13",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 13 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p06.webp"
+      "img/papers/2022/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -771,7 +772,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (26% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (26% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 26
@@ -783,9 +784,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q14",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 14 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p06.webp"
+      "img/papers/2022/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -794,7 +795,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 74
@@ -806,9 +807,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q15",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 15 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p07.webp"
+      "img/papers/2022/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -817,7 +818,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (65% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (65% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 65
@@ -829,9 +830,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q16",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 16 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p07.webp"
+      "img/papers/2022/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -840,7 +841,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (28% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (28% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 28
@@ -852,9 +853,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q17",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 17 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p07.webp"
+      "img/papers/2022/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -863,7 +864,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (29% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (29% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 29
@@ -875,9 +876,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q18",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 18 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 18 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p08.webp"
+      "img/papers/2022/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -886,7 +887,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (95% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (95% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 95
@@ -898,9 +899,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q19",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 19 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 19 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p08.webp"
+      "img/papers/2022/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -909,7 +910,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 78
@@ -921,9 +922,9 @@ export const QUESTIONS = [
     "source": "2022 HKDSE · P1 Sec A Q20",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 20 on the 2022 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2022 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2022/p08.webp"
+      "img/papers/2022/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -932,7 +933,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (81% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (81% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 81
@@ -944,9 +945,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2021 HKDSE Paper 1 Section A page below (refer to the attached 2021 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2021/p01.webp",
+      "img/papers/2021/q01.webp",
       "img/papers/2021/map.webp"
     ],
     "options": {
@@ -956,7 +957,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (59% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (59% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 59
@@ -968,9 +969,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2021 HKDSE Paper 1 Section A page below (refer to the attached 2021 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2021/p01.webp",
+      "img/papers/2021/q02.webp",
       "img/papers/2021/map.webp"
     ],
     "options": {
@@ -980,7 +981,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (44% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (44% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 44
@@ -992,9 +993,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2021 HKDSE Paper 1 Section A page below (refer to the attached 2021 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2021/p01.webp",
+      "img/papers/2021/q03.webp",
       "img/papers/2021/map.webp"
     ],
     "options": {
@@ -1004,7 +1005,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (35% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (35% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 35
@@ -1016,9 +1017,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2021 HKDSE Paper 1 Section A page below (refer to the attached 2021 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2021/p02.webp",
+      "img/papers/2021/q04.webp",
       "img/papers/2021/map.webp"
     ],
     "options": {
@@ -1028,7 +1029,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (46% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (46% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 46
@@ -1040,9 +1041,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2021 HKDSE Paper 1 Section A page below (refer to the attached 2021 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2021/p02.webp",
+      "img/papers/2021/q05.webp",
       "img/papers/2021/map.webp"
     ],
     "options": {
@@ -1052,7 +1053,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (54% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (54% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 54
@@ -1064,9 +1065,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2021 HKDSE Paper 1 Section A page below (refer to the attached 2021 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 6 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2021/p02.webp",
+      "img/papers/2021/q06.webp",
       "img/papers/2021/map.webp"
     ],
     "options": {
@@ -1076,7 +1077,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (64% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (64% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 64
@@ -1088,9 +1089,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q7",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 7 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 7 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p03.webp"
+      "img/papers/2021/q07.webp"
     ],
     "options": {
       "A": "A",
@@ -1099,7 +1100,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (35% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (35% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 35
@@ -1111,9 +1112,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q8",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 8 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 8 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p03.webp"
+      "img/papers/2021/q08.webp"
     ],
     "options": {
       "A": "A",
@@ -1122,7 +1123,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (23% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (23% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 23
@@ -1134,9 +1135,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q9",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 9 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p04.webp"
+      "img/papers/2021/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -1145,7 +1146,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 78
@@ -1157,9 +1158,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q10",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 10 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p04.webp"
+      "img/papers/2021/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -1168,7 +1169,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (18% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (18% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 18
@@ -1180,9 +1181,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q11",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 11 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 11 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p05.webp"
+      "img/papers/2021/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -1191,7 +1192,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (43% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (43% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 43
@@ -1203,9 +1204,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q12",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 12 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 12 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p05.webp"
+      "img/papers/2021/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -1214,7 +1215,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (30% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (30% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 30
@@ -1226,9 +1227,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q13",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 13 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p05.webp"
+      "img/papers/2021/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -1237,7 +1238,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (86% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (86% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 86
@@ -1249,9 +1250,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q14",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 14 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p06.webp"
+      "img/papers/2021/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -1260,7 +1261,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (55% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (55% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 55
@@ -1272,9 +1273,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q15",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 15 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p06.webp"
+      "img/papers/2021/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -1283,7 +1284,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (61% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (61% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 61
@@ -1295,9 +1296,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q16",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 16 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p07.webp"
+      "img/papers/2021/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -1306,7 +1307,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (73% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (73% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 73
@@ -1318,9 +1319,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q17",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 17 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p07.webp"
+      "img/papers/2021/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -1329,7 +1330,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (31% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (31% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 31
@@ -1341,9 +1342,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q18",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 18 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 18 below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p08.webp"
+      "img/papers/2021/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -1352,7 +1353,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (43% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (43% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 43
@@ -1364,9 +1365,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q19",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 19 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 19 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p09.webp"
+      "img/papers/2021/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -1375,7 +1376,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (34% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (34% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 34
@@ -1387,9 +1388,9 @@ export const QUESTIONS = [
     "source": "2021 HKDSE · P1 Sec A Q20",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 20 on the 2021 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2021 HKDSE Question 20 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2021/p09.webp"
+      "img/papers/2021/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -1398,7 +1399,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 74
@@ -1410,9 +1411,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2020 HKDSE Paper 1 Section A page below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
+    "stem": "Answer 2020 HKDSE Question 1 below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
     "images": [
-      "img/papers/2020/p01.webp"
+      "img/papers/2020/q01.webp"
     ],
     "options": {
       "A": "A",
@@ -1421,7 +1422,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 78
@@ -1433,9 +1434,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2020 HKDSE Paper 1 Section A page below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
+    "stem": "Answer 2020 HKDSE Question 2 below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
     "images": [
-      "img/papers/2020/p01.webp"
+      "img/papers/2020/q02.webp"
     ],
     "options": {
       "A": "A",
@@ -1444,7 +1445,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (29% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (29% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 29
@@ -1456,9 +1457,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2020 HKDSE Paper 1 Section A page below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
+    "stem": "Answer 2020 HKDSE Question 3 below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
     "images": [
-      "img/papers/2020/p01.webp"
+      "img/papers/2020/q03.webp"
     ],
     "options": {
       "A": "A",
@@ -1467,7 +1468,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (14% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (14% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 14
@@ -1479,9 +1480,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2020 HKDSE Paper 1 Section A page below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
+    "stem": "Answer 2020 HKDSE Question 4 below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
     "images": [
-      "img/papers/2020/p02.webp"
+      "img/papers/2020/q04.webp"
     ],
     "options": {
       "A": "A",
@@ -1490,7 +1491,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (65% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (65% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 65
@@ -1502,9 +1503,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2020 HKDSE Paper 1 Section A page below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
+    "stem": "Answer 2020 HKDSE Question 5 below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
     "images": [
-      "img/papers/2020/p02.webp"
+      "img/papers/2020/q05.webp"
     ],
     "options": {
       "A": "A",
@@ -1513,7 +1514,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (26% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (26% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 26
@@ -1525,9 +1526,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2020 HKDSE Paper 1 Section A page below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
+    "stem": "Answer 2020 HKDSE Question 6 below. (Note: the 2020 Map Extract PDF was missing from the source Drive folder.)",
     "images": [
-      "img/papers/2020/p02.webp"
+      "img/papers/2020/q06.webp"
     ],
     "options": {
       "A": "A",
@@ -1536,7 +1537,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (56% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (56% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 56
@@ -1548,9 +1549,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q7",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 7 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 7 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p03.webp"
+      "img/papers/2020/q07.webp"
     ],
     "options": {
       "A": "A",
@@ -1559,7 +1560,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (65% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (65% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 65
@@ -1571,9 +1572,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q8",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 8 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 8 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p03.webp"
+      "img/papers/2020/q08.webp"
     ],
     "options": {
       "A": "A",
@@ -1582,7 +1583,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 74
@@ -1594,9 +1595,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q9",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 9 below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p04.webp"
+      "img/papers/2020/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -1605,7 +1606,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (70% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (70% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 70
@@ -1617,9 +1618,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q10",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 10 below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p04.webp"
+      "img/papers/2020/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -1628,7 +1629,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (51% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (51% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 51
@@ -1640,9 +1641,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q11",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 11 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 11 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p05.webp"
+      "img/papers/2020/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -1651,7 +1652,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (83% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (83% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 83
@@ -1663,9 +1664,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q12",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 12 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 12 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p05.webp"
+      "img/papers/2020/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -1674,7 +1675,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (20% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (20% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 20
@@ -1686,9 +1687,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q13",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 13 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p05.webp"
+      "img/papers/2020/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -1697,7 +1698,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (89% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (89% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 89
@@ -1709,9 +1710,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q14",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 14 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p06.webp"
+      "img/papers/2020/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -1720,7 +1721,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (45% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (45% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 45
@@ -1732,9 +1733,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q15",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 15 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p06.webp"
+      "img/papers/2020/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -1743,7 +1744,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (93% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (93% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 93
@@ -1755,9 +1756,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q16",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 16 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p07.webp"
+      "img/papers/2020/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -1766,7 +1767,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (65% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (65% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 65
@@ -1778,9 +1779,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q17",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 17 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p07.webp"
+      "img/papers/2020/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -1789,7 +1790,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (60% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (60% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 60
@@ -1801,9 +1802,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q18",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 18 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 18 below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p08.webp"
+      "img/papers/2020/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -1812,7 +1813,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (80% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (80% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 80
@@ -1824,9 +1825,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q19",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 19 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 19 below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p08.webp"
+      "img/papers/2020/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -1835,7 +1836,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (85% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (85% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 85
@@ -1847,9 +1848,9 @@ export const QUESTIONS = [
     "source": "2020 HKDSE · P1 Sec A Q20",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 20 on the 2020 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2020 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2020/p09.webp"
+      "img/papers/2020/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -1858,7 +1859,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (55% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (55% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 55
@@ -1870,9 +1871,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2019 HKDSE Paper 1 Section A page below (refer to the attached 2019 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2019/p01.webp",
+      "img/papers/2019/q01.webp",
       "img/papers/2019/map.webp"
     ],
     "options": {
@@ -1882,7 +1883,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (62% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (62% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 62
@@ -1894,9 +1895,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2019 HKDSE Paper 1 Section A page below (refer to the attached 2019 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2019/p01.webp",
+      "img/papers/2019/q02.webp",
       "img/papers/2019/map.webp"
     ],
     "options": {
@@ -1906,7 +1907,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (68% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (68% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 68
@@ -1918,9 +1919,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2019 HKDSE Paper 1 Section A page below (refer to the attached 2019 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2019/p01.webp",
+      "img/papers/2019/q03.webp",
       "img/papers/2019/map.webp"
     ],
     "options": {
@@ -1930,7 +1931,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (50% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (50% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 50
@@ -1942,9 +1943,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2019 HKDSE Paper 1 Section A page below (refer to the attached 2019 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2019/p02.webp",
+      "img/papers/2019/q04.webp",
       "img/papers/2019/map.webp"
     ],
     "options": {
@@ -1954,7 +1955,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (62% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (62% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 62
@@ -1966,9 +1967,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2019 HKDSE Paper 1 Section A page below (refer to the attached 2019 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2019/p02.webp",
+      "img/papers/2019/q05.webp",
       "img/papers/2019/map.webp"
     ],
     "options": {
@@ -1978,7 +1979,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (41% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (41% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 41
@@ -1990,9 +1991,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2019 HKDSE Paper 1 Section A page below (refer to the attached 2019 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 6 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2019/p02.webp",
+      "img/papers/2019/q06.webp",
       "img/papers/2019/map.webp"
     ],
     "options": {
@@ -2002,7 +2003,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (40% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (40% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 40
@@ -2014,9 +2015,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q7",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 7 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 7 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p03.webp"
+      "img/papers/2019/q07.webp"
     ],
     "options": {
       "A": "A",
@@ -2025,7 +2026,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (46% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (46% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 46
@@ -2037,9 +2038,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q8",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 8 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 8 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p04.webp"
+      "img/papers/2019/q08.webp"
     ],
     "options": {
       "A": "A",
@@ -2048,7 +2049,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (54% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (54% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 54
@@ -2060,9 +2061,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q9",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 9 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p05.webp"
+      "img/papers/2019/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -2071,7 +2072,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (70% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (70% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 70
@@ -2083,9 +2084,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q10",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 10 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p06.webp"
+      "img/papers/2019/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -2094,7 +2095,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (87% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (87% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 87
@@ -2106,9 +2107,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q11",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 11 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 11 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p06.webp"
+      "img/papers/2019/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -2117,7 +2118,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (66% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (66% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 66
@@ -2129,9 +2130,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q12",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 12 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 12 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p07.webp"
+      "img/papers/2019/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -2140,7 +2141,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (73% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (73% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 73
@@ -2152,9 +2153,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q13",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 13 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p07.webp"
+      "img/papers/2019/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -2163,7 +2164,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (40% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (40% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 40
@@ -2175,9 +2176,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q14",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 14 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p08.webp"
+      "img/papers/2019/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -2186,7 +2187,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (92% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (92% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 92
@@ -2198,9 +2199,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q15",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 15 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p08.webp"
+      "img/papers/2019/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -2209,7 +2210,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (44% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (44% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 44
@@ -2221,9 +2222,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q16",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 16 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p08.webp"
+      "img/papers/2019/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -2232,7 +2233,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (63% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (63% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 63
@@ -2244,9 +2245,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q17",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 17 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p09.webp"
+      "img/papers/2019/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -2255,7 +2256,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (58% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (58% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 58
@@ -2267,9 +2268,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q18",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 18 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 18 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p09.webp"
+      "img/papers/2019/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -2278,7 +2279,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (75% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (75% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 75
@@ -2290,9 +2291,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q19",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 19 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 19 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p09.webp"
+      "img/papers/2019/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -2301,7 +2302,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (53% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (53% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 53
@@ -2313,9 +2314,9 @@ export const QUESTIONS = [
     "source": "2019 HKDSE · P1 Sec A Q20",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 20 on the 2019 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2019 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2019/p10.webp"
+      "img/papers/2019/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -2324,7 +2325,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (68% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (68% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 68
@@ -2336,9 +2337,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2018 HKDSE Paper 1 Section A page below (refer to the attached 2018 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2018/p01.webp",
+      "img/papers/2018/q01.webp",
       "img/papers/2018/map.webp"
     ],
     "options": {
@@ -2348,7 +2349,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (43% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (43% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 43
@@ -2360,9 +2361,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2018 HKDSE Paper 1 Section A page below (refer to the attached 2018 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2018/p01.webp",
+      "img/papers/2018/q02.webp",
       "img/papers/2018/map.webp"
     ],
     "options": {
@@ -2372,7 +2373,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (56% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (56% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 56
@@ -2384,9 +2385,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2018 HKDSE Paper 1 Section A page below (refer to the attached 2018 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2018/p02.webp",
+      "img/papers/2018/q03.webp",
       "img/papers/2018/map.webp"
     ],
     "options": {
@@ -2396,7 +2397,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (30% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (30% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 30
@@ -2408,9 +2409,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2018 HKDSE Paper 1 Section A page below (refer to the attached 2018 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2018/p02.webp",
+      "img/papers/2018/q04.webp",
       "img/papers/2018/map.webp"
     ],
     "options": {
@@ -2420,7 +2421,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (36% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (36% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 36
@@ -2432,9 +2433,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2018 HKDSE Paper 1 Section A page below (refer to the attached 2018 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2018/p02.webp",
+      "img/papers/2018/q05.webp",
       "img/papers/2018/map.webp"
     ],
     "options": {
@@ -2444,7 +2445,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (61% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (61% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 61
@@ -2456,9 +2457,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2018 HKDSE Paper 1 Section A page below (refer to the attached 2018 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 6 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2018/p02.webp",
+      "img/papers/2018/q06.webp",
       "img/papers/2018/map.webp"
     ],
     "options": {
@@ -2468,7 +2469,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (54% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (54% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 54
@@ -2480,9 +2481,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q7",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 7 on the 2018 HKDSE Paper 1 Section A page below (refer to the attached 2018 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 7 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2018/p03.webp",
+      "img/papers/2018/q07.webp",
       "img/papers/2018/map.webp"
     ],
     "options": {
@@ -2492,7 +2493,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (53% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (53% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 53
@@ -2504,9 +2505,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q8",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 8 on the 2018 HKDSE Paper 1 Section A page below (refer to the attached 2018 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 8 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2018/p03.webp",
+      "img/papers/2018/q08.webp",
       "img/papers/2018/map.webp"
     ],
     "options": {
@@ -2516,7 +2517,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (80% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (80% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 80
@@ -2528,9 +2529,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q9",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 9 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p03.webp"
+      "img/papers/2018/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -2539,7 +2540,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (80% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (80% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 80
@@ -2551,9 +2552,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q10",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 10 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p04.webp"
+      "img/papers/2018/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -2562,7 +2563,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (92% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (92% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 92
@@ -2574,9 +2575,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q11",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 11 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 11 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p04.webp"
+      "img/papers/2018/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -2585,7 +2586,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (58% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (58% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 58
@@ -2597,9 +2598,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q12",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 12 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 12 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p05.webp"
+      "img/papers/2018/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -2608,7 +2609,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (79% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (79% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 79
@@ -2620,9 +2621,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q13",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 13 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p05.webp"
+      "img/papers/2018/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -2631,7 +2632,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (82% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (82% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 82
@@ -2643,9 +2644,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q14",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 14 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p06.webp"
+      "img/papers/2018/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -2654,7 +2655,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (66% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (66% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 66
@@ -2666,9 +2667,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q15",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 15 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p06.webp"
+      "img/papers/2018/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -2677,7 +2678,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (71% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (71% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 71
@@ -2689,9 +2690,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q16",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 16 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p07.webp"
+      "img/papers/2018/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -2700,7 +2701,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (41% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (41% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 41
@@ -2712,9 +2713,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q17",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 17 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p07.webp"
+      "img/papers/2018/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -2723,7 +2724,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (69% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (69% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 69
@@ -2735,9 +2736,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q18",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 18 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 18 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p08.webp"
+      "img/papers/2018/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -2746,7 +2747,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (87% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (87% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 87
@@ -2758,9 +2759,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q19",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 19 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 19 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p08.webp"
+      "img/papers/2018/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -2769,7 +2770,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (53% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (53% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 53
@@ -2781,9 +2782,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q20",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 20 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p08.webp"
+      "img/papers/2018/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -2792,7 +2793,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 78
@@ -2804,9 +2805,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q21",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 21 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 21 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p08.webp"
+      "img/papers/2018/q21.webp"
     ],
     "options": {
       "A": "A",
@@ -2815,7 +2816,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (22% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (22% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 22
@@ -2827,9 +2828,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q22",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 22 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 22 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p09.webp"
+      "img/papers/2018/q22.webp"
     ],
     "options": {
       "A": "A",
@@ -2838,7 +2839,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (63% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (63% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 63
@@ -2850,9 +2851,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q23",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 23 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 23 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p09.webp"
+      "img/papers/2018/q23.webp"
     ],
     "options": {
       "A": "A",
@@ -2861,7 +2862,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (27% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (27% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 27
@@ -2873,9 +2874,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q24",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 24 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 24 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p09.webp"
+      "img/papers/2018/q24.webp"
     ],
     "options": {
       "A": "A",
@@ -2884,7 +2885,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (79% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (79% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 79
@@ -2896,9 +2897,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q25",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 25 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 25 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p10.webp"
+      "img/papers/2018/q25.webp"
     ],
     "options": {
       "A": "A",
@@ -2907,7 +2908,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 77
@@ -2919,9 +2920,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q26",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 26 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 26 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p10.webp"
+      "img/papers/2018/q26.webp"
     ],
     "options": {
       "A": "A",
@@ -2930,7 +2931,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (19% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (19% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 19
@@ -2942,9 +2943,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q27",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 27 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 27 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p10.webp"
+      "img/papers/2018/q27.webp"
     ],
     "options": {
       "A": "A",
@@ -2953,7 +2954,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 77
@@ -2965,9 +2966,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q28",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 28 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 28 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p11.webp"
+      "img/papers/2018/q28.webp"
     ],
     "options": {
       "A": "A",
@@ -2976,7 +2977,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (97% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (97% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 97
@@ -2988,9 +2989,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q29",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 29 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 29 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p11.webp"
+      "img/papers/2018/q29.webp"
     ],
     "options": {
       "A": "A",
@@ -2999,7 +3000,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (62% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (62% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 62
@@ -3011,9 +3012,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q30",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 30 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 30 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p12.webp"
+      "img/papers/2018/q30.webp"
     ],
     "options": {
       "A": "A",
@@ -3022,7 +3023,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (75% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (75% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 75
@@ -3034,9 +3035,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q31",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 31 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 31 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p12.webp"
+      "img/papers/2018/q31.webp"
     ],
     "options": {
       "A": "A",
@@ -3045,7 +3046,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (48% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (48% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 48
@@ -3057,9 +3058,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q32",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 32 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 32 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p12.webp"
+      "img/papers/2018/q32.webp"
     ],
     "options": {
       "A": "A",
@@ -3068,7 +3069,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 74
@@ -3080,9 +3081,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q33",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 33 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 33 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p13.webp"
+      "img/papers/2018/q33.webp"
     ],
     "options": {
       "A": "A",
@@ -3091,7 +3092,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 77
@@ -3103,9 +3104,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q34",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 34 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 34 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p13.webp"
+      "img/papers/2018/q34.webp"
     ],
     "options": {
       "A": "A",
@@ -3114,7 +3115,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (60% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (60% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 60
@@ -3126,9 +3127,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q35",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 35 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 35 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p13.webp"
+      "img/papers/2018/q35.webp"
     ],
     "options": {
       "A": "A",
@@ -3137,7 +3138,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (82% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (82% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 82
@@ -3149,9 +3150,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q36",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 36 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 36 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p13.webp"
+      "img/papers/2018/q36.webp"
     ],
     "options": {
       "A": "A",
@@ -3160,7 +3161,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (85% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (85% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 85
@@ -3172,9 +3173,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q37",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 37 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 37 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p14.webp"
+      "img/papers/2018/q37.webp"
     ],
     "options": {
       "A": "A",
@@ -3183,7 +3184,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (59% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (59% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 59
@@ -3195,9 +3196,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q38",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 38 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 38 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p14.webp"
+      "img/papers/2018/q38.webp"
     ],
     "options": {
       "A": "A",
@@ -3206,7 +3207,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (37% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (37% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 37
@@ -3218,9 +3219,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q39",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 39 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 39 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p15.webp"
+      "img/papers/2018/q39.webp"
     ],
     "options": {
       "A": "A",
@@ -3229,7 +3230,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (90% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (90% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 90
@@ -3241,9 +3242,9 @@ export const QUESTIONS = [
     "source": "2018 HKDSE · P1 Sec A Q40",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 40 on the 2018 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2018 HKDSE Question 40 below (click to zoom full size).",
     "images": [
-      "img/papers/2018/p15.webp"
+      "img/papers/2018/q40.webp"
     ],
     "options": {
       "A": "A",
@@ -3252,7 +3253,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (84% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (84% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 84
@@ -3264,9 +3265,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2017 HKDSE Paper 1 Section A page below (refer to the attached 2017 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2017/p01.webp",
+      "img/papers/2017/q01.webp",
       "img/papers/2017/map.webp"
     ],
     "options": {
@@ -3276,7 +3277,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3287,9 +3288,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2017 HKDSE Paper 1 Section A page below (refer to the attached 2017 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2017/p01.webp",
+      "img/papers/2017/q02.webp",
       "img/papers/2017/map.webp"
     ],
     "options": {
@@ -3299,7 +3300,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3310,9 +3311,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2017 HKDSE Paper 1 Section A page below (refer to the attached 2017 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2017/p01.webp",
+      "img/papers/2017/q03.webp",
       "img/papers/2017/map.webp"
     ],
     "options": {
@@ -3322,7 +3323,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3333,9 +3334,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2017 HKDSE Paper 1 Section A page below (refer to the attached 2017 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2017/p01.webp",
+      "img/papers/2017/q04.webp",
       "img/papers/2017/map.webp"
     ],
     "options": {
@@ -3345,7 +3346,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3356,9 +3357,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2017 HKDSE Paper 1 Section A page below (refer to the attached 2017 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2017/p02.webp",
+      "img/papers/2017/q05.webp",
       "img/papers/2017/map.webp"
     ],
     "options": {
@@ -3368,7 +3369,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3379,9 +3380,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2017 HKDSE Paper 1 Section A page below (refer to the attached 2017 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 6 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2017/p02.webp",
+      "img/papers/2017/q06.webp",
       "img/papers/2017/map.webp"
     ],
     "options": {
@@ -3391,7 +3392,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3402,9 +3403,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q7",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 7 on the 2017 HKDSE Paper 1 Section A page below (refer to the attached 2017 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 7 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2017/p02.webp",
+      "img/papers/2017/q07.webp",
       "img/papers/2017/map.webp"
     ],
     "options": {
@@ -3414,7 +3415,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3425,9 +3426,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q8",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 8 on the 2017 HKDSE Paper 1 Section A page below (refer to the attached 2017 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 8 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2017/p02.webp",
+      "img/papers/2017/q08.webp",
       "img/papers/2017/map.webp"
     ],
     "options": {
@@ -3437,7 +3438,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3448,9 +3449,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q9",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 9 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p03.webp"
+      "img/papers/2017/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -3459,7 +3460,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3470,9 +3471,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q10",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 10 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p03.webp"
+      "img/papers/2017/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -3481,7 +3482,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3492,9 +3493,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q11",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 11 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 11 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p03.webp"
+      "img/papers/2017/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -3503,7 +3504,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3514,9 +3515,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q12",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 12 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 12 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p04.webp"
+      "img/papers/2017/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -3525,7 +3526,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3536,9 +3537,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q13",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 13 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p04.webp"
+      "img/papers/2017/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -3547,7 +3548,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3558,9 +3559,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q14",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 14 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p05.webp"
+      "img/papers/2017/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -3569,7 +3570,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3580,9 +3581,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q15",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 15 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p05.webp"
+      "img/papers/2017/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -3591,7 +3592,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3602,9 +3603,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q16",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 16 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p06.webp"
+      "img/papers/2017/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -3613,7 +3614,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3624,9 +3625,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q17",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 17 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p06.webp"
+      "img/papers/2017/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -3635,7 +3636,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3646,9 +3647,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q18",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 18 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 18 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p06.webp"
+      "img/papers/2017/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -3657,7 +3658,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3668,9 +3669,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q19",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 19 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 19 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p07.webp"
+      "img/papers/2017/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -3679,7 +3680,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3690,9 +3691,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q20",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 20 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p07.webp"
+      "img/papers/2017/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -3701,7 +3702,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3712,9 +3713,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q21",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 21 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 21 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p07.webp"
+      "img/papers/2017/q21.webp"
     ],
     "options": {
       "A": "A",
@@ -3723,7 +3724,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3734,9 +3735,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q22",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 22 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 22 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p07.webp"
+      "img/papers/2017/q22.webp"
     ],
     "options": {
       "A": "A",
@@ -3745,7 +3746,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3756,9 +3757,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q23",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 23 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 23 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p08.webp"
+      "img/papers/2017/q23.webp"
     ],
     "options": {
       "A": "A",
@@ -3767,7 +3768,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3778,9 +3779,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q24",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 24 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 24 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p08.webp"
+      "img/papers/2017/q24.webp"
     ],
     "options": {
       "A": "A",
@@ -3789,7 +3790,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3800,9 +3801,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q25",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 25 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 25 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p09.webp"
+      "img/papers/2017/q25.webp"
     ],
     "options": {
       "A": "A",
@@ -3811,7 +3812,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3822,9 +3823,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q26",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 26 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 26 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p09.webp"
+      "img/papers/2017/q26.webp"
     ],
     "options": {
       "A": "A",
@@ -3833,7 +3834,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3844,9 +3845,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q27",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 27 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 27 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p09.webp"
+      "img/papers/2017/q27.webp"
     ],
     "options": {
       "A": "A",
@@ -3855,7 +3856,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3866,9 +3867,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q28",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 28 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 28 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p10.webp"
+      "img/papers/2017/q28.webp"
     ],
     "options": {
       "A": "A",
@@ -3877,7 +3878,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3888,9 +3889,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q29",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 29 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 29 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p10.webp"
+      "img/papers/2017/q29.webp"
     ],
     "options": {
       "A": "A",
@@ -3899,7 +3900,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3910,9 +3911,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q30",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 30 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 30 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p11.webp"
+      "img/papers/2017/q30.webp"
     ],
     "options": {
       "A": "A",
@@ -3921,7 +3922,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3932,9 +3933,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q31",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 31 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 31 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p11.webp"
+      "img/papers/2017/q31.webp"
     ],
     "options": {
       "A": "A",
@@ -3943,7 +3944,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3954,9 +3955,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q32",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 32 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 32 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p11.webp"
+      "img/papers/2017/q32.webp"
     ],
     "options": {
       "A": "A",
@@ -3965,7 +3966,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3976,9 +3977,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q33",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 33 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 33 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p12.webp"
+      "img/papers/2017/q33.webp"
     ],
     "options": {
       "A": "A",
@@ -3987,7 +3988,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -3998,9 +3999,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q34",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 34 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 34 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p12.webp"
+      "img/papers/2017/q34.webp"
     ],
     "options": {
       "A": "A",
@@ -4009,7 +4010,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4020,9 +4021,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q35",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 35 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 35 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p13.webp"
+      "img/papers/2017/q35.webp"
     ],
     "options": {
       "A": "A",
@@ -4031,7 +4032,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4042,9 +4043,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q36",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 36 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 36 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p13.webp"
+      "img/papers/2017/q36.webp"
     ],
     "options": {
       "A": "A",
@@ -4053,7 +4054,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4064,9 +4065,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q37",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 37 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 37 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p14.webp"
+      "img/papers/2017/q37.webp"
     ],
     "options": {
       "A": "A",
@@ -4075,7 +4076,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4086,9 +4087,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q38",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 38 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 38 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p14.webp"
+      "img/papers/2017/q38.webp"
     ],
     "options": {
       "A": "A",
@@ -4097,7 +4098,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4108,9 +4109,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q39",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 39 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 39 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p15.webp"
+      "img/papers/2017/q39.webp"
     ],
     "options": {
       "A": "A",
@@ -4119,7 +4120,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4130,9 +4131,9 @@ export const QUESTIONS = [
     "source": "2017 HKDSE · P1 Sec A Q40",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 40 on the 2017 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2017 HKDSE Question 40 below (click to zoom full size).",
     "images": [
-      "img/papers/2017/p15.webp"
+      "img/papers/2017/q40.webp"
     ],
     "options": {
       "A": "A",
@@ -4141,7 +4142,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4152,9 +4153,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2016 HKDSE Paper 1 Section A page below (refer to the attached 2016 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2016/p01.webp",
+      "img/papers/2016/q01.webp",
       "img/papers/2016/map.webp"
     ],
     "options": {
@@ -4164,7 +4165,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4175,9 +4176,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2016 HKDSE Paper 1 Section A page below (refer to the attached 2016 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2016/p01.webp",
+      "img/papers/2016/q02.webp",
       "img/papers/2016/map.webp"
     ],
     "options": {
@@ -4187,7 +4188,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4198,9 +4199,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2016 HKDSE Paper 1 Section A page below (refer to the attached 2016 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2016/p01.webp",
+      "img/papers/2016/q03.webp",
       "img/papers/2016/map.webp"
     ],
     "options": {
@@ -4210,7 +4211,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4221,9 +4222,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2016 HKDSE Paper 1 Section A page below (refer to the attached 2016 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2016/p01.webp",
+      "img/papers/2016/q04.webp",
       "img/papers/2016/map.webp"
     ],
     "options": {
@@ -4233,7 +4234,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4244,9 +4245,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2016 HKDSE Paper 1 Section A page below (refer to the attached 2016 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2016/p01.webp",
+      "img/papers/2016/q05.webp",
       "img/papers/2016/map.webp"
     ],
     "options": {
@@ -4256,7 +4257,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4267,9 +4268,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2016 HKDSE Paper 1 Section A page below (refer to the attached 2016 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 6 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2016/p02.webp",
+      "img/papers/2016/q06.webp",
       "img/papers/2016/map.webp"
     ],
     "options": {
@@ -4279,7 +4280,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4290,9 +4291,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q7",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 7 on the 2016 HKDSE Paper 1 Section A page below (refer to the attached 2016 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 7 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2016/p03.webp",
+      "img/papers/2016/q07.webp",
       "img/papers/2016/map.webp"
     ],
     "options": {
@@ -4302,7 +4303,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4313,9 +4314,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q8",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 8 on the 2016 HKDSE Paper 1 Section A page below (refer to the attached 2016 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 8 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2016/p03.webp",
+      "img/papers/2016/q08.webp",
       "img/papers/2016/map.webp"
     ],
     "options": {
@@ -4325,7 +4326,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4336,10 +4337,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q9",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 using the shared figure on the first image and the question on the second image below (click to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 9 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p03.webp",
-      "img/papers/2016/p04.webp"
+      "img/papers/2016/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -4348,7 +4348,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4359,10 +4359,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q10",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 using the shared figure on the first image and the question on the second image below (click to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 10 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p03.webp",
-      "img/papers/2016/p04.webp"
+      "img/papers/2016/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -4371,7 +4370,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4382,10 +4381,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q11",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 11 using the shared figure on the first image and the question on the second image below (click to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 11 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p03.webp",
-      "img/papers/2016/p04.webp"
+      "img/papers/2016/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -4394,7 +4392,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4405,9 +4403,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q12",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 12 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 12 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p05.webp"
+      "img/papers/2016/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -4416,7 +4414,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4427,9 +4425,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q13",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 13 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p05.webp"
+      "img/papers/2016/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -4438,7 +4436,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4449,9 +4447,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q14",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 14 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p06.webp"
+      "img/papers/2016/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -4460,7 +4458,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4471,9 +4469,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q15",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 15 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p06.webp"
+      "img/papers/2016/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -4482,7 +4480,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4493,9 +4491,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q16",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 16 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p06.webp"
+      "img/papers/2016/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -4504,7 +4502,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4515,9 +4513,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q17",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 17 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p07.webp"
+      "img/papers/2016/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -4526,7 +4524,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4537,9 +4535,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q18",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 18 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 18 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p07.webp"
+      "img/papers/2016/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -4548,7 +4546,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4559,9 +4557,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q19",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 19 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 19 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p07.webp"
+      "img/papers/2016/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -4570,7 +4568,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4581,9 +4579,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q20",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 20 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p08.webp"
+      "img/papers/2016/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -4592,7 +4590,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4603,9 +4601,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q21",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 21 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 21 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p08.webp"
+      "img/papers/2016/q21.webp"
     ],
     "options": {
       "A": "A",
@@ -4614,7 +4612,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4625,9 +4623,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q22",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 22 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 22 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p08.webp"
+      "img/papers/2016/q22.webp"
     ],
     "options": {
       "A": "A",
@@ -4636,7 +4634,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4647,9 +4645,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q23",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 23 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 23 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p08.webp"
+      "img/papers/2016/q23.webp"
     ],
     "options": {
       "A": "A",
@@ -4658,7 +4656,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4669,9 +4667,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q24",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 24 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 24 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p09.webp"
+      "img/papers/2016/q24.webp"
     ],
     "options": {
       "A": "A",
@@ -4680,7 +4678,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4691,9 +4689,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q25",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 25 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 25 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p09.webp"
+      "img/papers/2016/q25.webp"
     ],
     "options": {
       "A": "A",
@@ -4702,7 +4700,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4713,9 +4711,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q26",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 26 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 26 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p09.webp"
+      "img/papers/2016/q26.webp"
     ],
     "options": {
       "A": "A",
@@ -4724,7 +4722,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4735,9 +4733,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q27",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 27 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 27 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p10.webp"
+      "img/papers/2016/q27.webp"
     ],
     "options": {
       "A": "A",
@@ -4746,7 +4744,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4757,9 +4755,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q28",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 28 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 28 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p10.webp"
+      "img/papers/2016/q28.webp"
     ],
     "options": {
       "A": "A",
@@ -4768,7 +4766,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4779,9 +4777,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q29",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 29 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 29 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p11.webp"
+      "img/papers/2016/q29.webp"
     ],
     "options": {
       "A": "A",
@@ -4790,7 +4788,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4801,9 +4799,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q30",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 30 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 30 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p11.webp"
+      "img/papers/2016/q30.webp"
     ],
     "options": {
       "A": "A",
@@ -4812,7 +4810,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4823,9 +4821,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q31",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 31 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 31 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p11.webp"
+      "img/papers/2016/q31.webp"
     ],
     "options": {
       "A": "A",
@@ -4834,7 +4832,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4845,9 +4843,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q32",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 32 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 32 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p12.webp"
+      "img/papers/2016/q32.webp"
     ],
     "options": {
       "A": "A",
@@ -4856,7 +4854,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4867,9 +4865,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q33",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 33 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 33 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p12.webp"
+      "img/papers/2016/q33.webp"
     ],
     "options": {
       "A": "A",
@@ -4878,7 +4876,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4889,9 +4887,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q34",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 34 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 34 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p13.webp"
+      "img/papers/2016/q34.webp"
     ],
     "options": {
       "A": "A",
@@ -4900,7 +4898,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4911,9 +4909,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q35",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 35 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 35 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p13.webp"
+      "img/papers/2016/q35.webp"
     ],
     "options": {
       "A": "A",
@@ -4922,7 +4920,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4933,9 +4931,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q36",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 36 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 36 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p13.webp"
+      "img/papers/2016/q36.webp"
     ],
     "options": {
       "A": "A",
@@ -4944,7 +4942,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4955,9 +4953,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q37",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 37 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 37 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p14.webp"
+      "img/papers/2016/q37.webp"
     ],
     "options": {
       "A": "A",
@@ -4966,7 +4964,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4977,9 +4975,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q38",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 38 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 38 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p14.webp"
+      "img/papers/2016/q38.webp"
     ],
     "options": {
       "A": "A",
@@ -4988,7 +4986,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -4999,9 +4997,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q39",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 39 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 39 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p15.webp"
+      "img/papers/2016/q39.webp"
     ],
     "options": {
       "A": "A",
@@ -5010,7 +5008,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5021,9 +5019,9 @@ export const QUESTIONS = [
     "source": "2016 HKDSE · P1 Sec A Q40",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 40 on the 2016 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2016 HKDSE Question 40 below (click to zoom full size).",
     "images": [
-      "img/papers/2016/p15.webp"
+      "img/papers/2016/q40.webp"
     ],
     "options": {
       "A": "A",
@@ -5032,7 +5030,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5043,9 +5041,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2015 HKDSE Paper 1 Section A page below (refer to the attached 2015 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2015/p01.webp",
+      "img/papers/2015/q01.webp",
       "img/papers/2015/map.webp"
     ],
     "options": {
@@ -5055,7 +5053,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5066,9 +5064,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2015 HKDSE Paper 1 Section A page below (refer to the attached 2015 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2015/p01.webp",
+      "img/papers/2015/q02.webp",
       "img/papers/2015/map.webp"
     ],
     "options": {
@@ -5078,7 +5076,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5089,9 +5087,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2015 HKDSE Paper 1 Section A page below (refer to the attached 2015 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2015/p01.webp",
+      "img/papers/2015/q03.webp",
       "img/papers/2015/map.webp"
     ],
     "options": {
@@ -5101,7 +5099,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5112,9 +5110,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2015 HKDSE Paper 1 Section A page below (refer to the attached 2015 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2015/p02.webp",
+      "img/papers/2015/q04.webp",
       "img/papers/2015/map.webp"
     ],
     "options": {
@@ -5124,7 +5122,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5135,9 +5133,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2015 HKDSE Paper 1 Section A page below (refer to the attached 2015 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2015/p02.webp",
+      "img/papers/2015/q05.webp",
       "img/papers/2015/map.webp"
     ],
     "options": {
@@ -5147,7 +5145,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5158,9 +5156,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2015 HKDSE Paper 1 Section A page below (refer to the attached 2015 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 6 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2015/p02.webp",
+      "img/papers/2015/q06.webp",
       "img/papers/2015/map.webp"
     ],
     "options": {
@@ -5170,7 +5168,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5181,9 +5179,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q7",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 7 on the 2015 HKDSE Paper 1 Section A page below (refer to the attached 2015 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 7 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2015/p02.webp",
+      "img/papers/2015/q07.webp",
       "img/papers/2015/map.webp"
     ],
     "options": {
@@ -5193,7 +5191,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5204,9 +5202,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q8",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 8 on the 2015 HKDSE Paper 1 Section A page below (refer to the attached 2015 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 8 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2015/p03.webp",
+      "img/papers/2015/q08.webp",
       "img/papers/2015/map.webp"
     ],
     "options": {
@@ -5216,7 +5214,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5227,9 +5225,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q9",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 9 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p03.webp"
+      "img/papers/2015/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -5238,7 +5236,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5249,10 +5247,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q10",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 using the shared figure on the first image and the question on the second image below (click to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 10 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p03.webp",
-      "img/papers/2015/p04.webp"
+      "img/papers/2015/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -5261,7 +5258,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5272,9 +5269,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q11",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 11 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 11 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p04.webp"
+      "img/papers/2015/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -5283,7 +5280,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5294,9 +5291,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q12",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 12 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 12 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p05.webp"
+      "img/papers/2015/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -5305,7 +5302,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5316,9 +5313,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q13",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 13 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p05.webp"
+      "img/papers/2015/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -5327,7 +5324,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5338,9 +5335,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q14",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 14 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 14 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p06.webp"
+      "img/papers/2015/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -5349,7 +5346,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5360,9 +5357,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q15",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 15 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 15 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p06.webp"
+      "img/papers/2015/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -5371,7 +5368,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5382,9 +5379,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q16",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 16 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p06.webp"
+      "img/papers/2015/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -5393,7 +5390,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5404,9 +5401,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q17",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 17 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p07.webp"
+      "img/papers/2015/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -5415,7 +5412,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5426,9 +5423,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q18",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 18 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 18 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p07.webp"
+      "img/papers/2015/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -5437,7 +5434,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5448,9 +5445,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q19",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 19 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 19 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p07.webp"
+      "img/papers/2015/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -5459,7 +5456,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5470,9 +5467,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q20",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 20 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p07.webp"
+      "img/papers/2015/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -5481,7 +5478,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5492,9 +5489,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q21",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 21 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 21 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p08.webp"
+      "img/papers/2015/q21.webp"
     ],
     "options": {
       "A": "A",
@@ -5503,7 +5500,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5514,9 +5511,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q22",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 22 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 22 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p08.webp"
+      "img/papers/2015/q22.webp"
     ],
     "options": {
       "A": "A",
@@ -5525,7 +5522,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5536,9 +5533,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q23",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 23 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 23 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p08.webp"
+      "img/papers/2015/q23.webp"
     ],
     "options": {
       "A": "A",
@@ -5547,7 +5544,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5558,9 +5555,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q24",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 24 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 24 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p08.webp"
+      "img/papers/2015/q24.webp"
     ],
     "options": {
       "A": "A",
@@ -5569,7 +5566,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5580,9 +5577,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q25",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 25 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 25 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p09.webp"
+      "img/papers/2015/q25.webp"
     ],
     "options": {
       "A": "A",
@@ -5591,7 +5588,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5602,9 +5599,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q26",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 26 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 26 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p09.webp"
+      "img/papers/2015/q26.webp"
     ],
     "options": {
       "A": "A",
@@ -5613,7 +5610,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5624,9 +5621,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q27",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 27 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 27 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p09.webp"
+      "img/papers/2015/q27.webp"
     ],
     "options": {
       "A": "A",
@@ -5635,7 +5632,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5646,9 +5643,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q28",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 28 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 28 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p09.webp"
+      "img/papers/2015/q28.webp"
     ],
     "options": {
       "A": "A",
@@ -5657,7 +5654,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5668,9 +5665,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q29",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 29 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 29 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p10.webp"
+      "img/papers/2015/q29.webp"
     ],
     "options": {
       "A": "A",
@@ -5679,7 +5676,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5690,9 +5687,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q30",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 30 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 30 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p10.webp"
+      "img/papers/2015/q30.webp"
     ],
     "options": {
       "A": "A",
@@ -5701,7 +5698,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5712,9 +5709,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q31",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 31 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 31 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p11.webp"
+      "img/papers/2015/q31.webp"
     ],
     "options": {
       "A": "A",
@@ -5723,7 +5720,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5734,9 +5731,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q32",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 32 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 32 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p11.webp"
+      "img/papers/2015/q32.webp"
     ],
     "options": {
       "A": "A",
@@ -5745,7 +5742,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5756,9 +5753,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q33",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 33 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 33 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p12.webp"
+      "img/papers/2015/q33.webp"
     ],
     "options": {
       "A": "A",
@@ -5767,7 +5764,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5778,9 +5775,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q34",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 34 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 34 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p12.webp"
+      "img/papers/2015/q34.webp"
     ],
     "options": {
       "A": "A",
@@ -5789,7 +5786,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5800,9 +5797,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q35",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 35 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 35 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p13.webp"
+      "img/papers/2015/q35.webp"
     ],
     "options": {
       "A": "A",
@@ -5811,7 +5808,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5822,9 +5819,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q36",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 36 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 36 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p13.webp"
+      "img/papers/2015/q36.webp"
     ],
     "options": {
       "A": "A",
@@ -5833,7 +5830,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5844,9 +5841,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q37",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 37 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 37 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p13.webp"
+      "img/papers/2015/q37.webp"
     ],
     "options": {
       "A": "A",
@@ -5855,7 +5852,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5866,9 +5863,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q38",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 38 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 38 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p14.webp"
+      "img/papers/2015/q38.webp"
     ],
     "options": {
       "A": "A",
@@ -5877,7 +5874,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5888,9 +5885,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q39",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 39 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 39 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p14.webp"
+      "img/papers/2015/q39.webp"
     ],
     "options": {
       "A": "A",
@@ -5899,7 +5896,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5910,9 +5907,9 @@ export const QUESTIONS = [
     "source": "2015 HKDSE · P1 Sec A Q40",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 40 on the 2015 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2015 HKDSE Question 40 below (click to zoom full size).",
     "images": [
-      "img/papers/2015/p15.webp"
+      "img/papers/2015/q40.webp"
     ],
     "options": {
       "A": "A",
@@ -5921,7 +5918,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -5932,9 +5929,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2014 HKDSE Paper 1 Section A page below (refer to the attached 2014 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2014/p01.webp",
+      "img/papers/2014/q01.webp",
       "img/papers/2014/map.webp"
     ],
     "options": {
@@ -5944,7 +5941,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (64% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (64% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 64
@@ -5956,9 +5953,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2014 HKDSE Paper 1 Section A page below (refer to the attached 2014 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2014/p01.webp",
+      "img/papers/2014/q02.webp",
       "img/papers/2014/map.webp"
     ],
     "options": {
@@ -5968,7 +5965,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (82% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (82% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 82
@@ -5980,9 +5977,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2014 HKDSE Paper 1 Section A page below (refer to the attached 2014 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2014/p01.webp",
+      "img/papers/2014/q03.webp",
       "img/papers/2014/map.webp"
     ],
     "options": {
@@ -5992,7 +5989,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (39% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (39% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 39
@@ -6004,9 +6001,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2014 HKDSE Paper 1 Section A page below (refer to the attached 2014 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2014/p01.webp",
+      "img/papers/2014/q04.webp",
       "img/papers/2014/map.webp"
     ],
     "options": {
@@ -6016,7 +6013,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (35% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (35% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 35
@@ -6028,9 +6025,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2014 HKDSE Paper 1 Section A page below (refer to the attached 2014 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2014/p01.webp",
+      "img/papers/2014/q05.webp",
       "img/papers/2014/map.webp"
     ],
     "options": {
@@ -6040,7 +6037,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (61% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (61% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 61
@@ -6052,9 +6049,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2014 HKDSE Paper 1 Section A page below (refer to the attached 2014 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 6 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2014/p02.webp",
+      "img/papers/2014/q06.webp",
       "img/papers/2014/map.webp"
     ],
     "options": {
@@ -6064,7 +6061,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (54% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (54% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 54
@@ -6076,9 +6073,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q7",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 7 on the 2014 HKDSE Paper 1 Section A page below (refer to the attached 2014 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 7 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2014/p02.webp",
+      "img/papers/2014/q07.webp",
       "img/papers/2014/map.webp"
     ],
     "options": {
@@ -6088,7 +6085,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (71% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (71% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 71
@@ -6100,9 +6097,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q8",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 8 on the 2014 HKDSE Paper 1 Section A page below (refer to the attached 2014 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 8 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2014/p02.webp",
+      "img/papers/2014/q08.webp",
       "img/papers/2014/map.webp"
     ],
     "options": {
@@ -6112,7 +6109,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (72% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (72% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 72
@@ -6124,9 +6121,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q9",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 9 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p02.webp"
+      "img/papers/2014/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -6135,7 +6132,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (35% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (35% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 35
@@ -6147,9 +6144,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q10",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 10 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p03.webp"
+      "img/papers/2014/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -6158,7 +6155,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (84% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (84% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 84
@@ -6170,9 +6167,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q11",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 11 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 11 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p03.webp"
+      "img/papers/2014/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -6181,7 +6178,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (73% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (73% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 73
@@ -6193,9 +6190,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q12",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 12 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 12 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p03.webp"
+      "img/papers/2014/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -6204,7 +6201,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (33% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (33% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 33
@@ -6216,9 +6213,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q13",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 13 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p04.webp"
+      "img/papers/2014/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -6227,7 +6224,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (64% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (64% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 64
@@ -6239,9 +6236,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q14",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 14 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p04.webp"
+      "img/papers/2014/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -6250,7 +6247,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 74
@@ -6262,9 +6259,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q15",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 15 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p05.webp"
+      "img/papers/2014/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -6273,7 +6270,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (44% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (44% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 44
@@ -6285,9 +6282,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q16",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 16 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p05.webp"
+      "img/papers/2014/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -6296,7 +6293,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (81% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (81% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 81
@@ -6308,9 +6305,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q17",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 17 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p05.webp"
+      "img/papers/2014/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -6319,7 +6316,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 74
@@ -6331,9 +6328,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q18",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 18 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 18 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p06.webp"
+      "img/papers/2014/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -6342,7 +6339,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 77
@@ -6354,9 +6351,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q19",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 19 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 19 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p06.webp"
+      "img/papers/2014/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -6365,7 +6362,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (39% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (39% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 39
@@ -6377,9 +6374,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q20",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 20 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p06.webp"
+      "img/papers/2014/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -6388,7 +6385,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (79% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (79% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 79
@@ -6400,9 +6397,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q21",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 21 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 21 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p07.webp"
+      "img/papers/2014/q21.webp"
     ],
     "options": {
       "A": "A",
@@ -6411,7 +6408,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (74% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 74
@@ -6423,9 +6420,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q22",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 22 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 22 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p07.webp"
+      "img/papers/2014/q22.webp"
     ],
     "options": {
       "A": "A",
@@ -6434,7 +6431,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (66% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (66% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 66
@@ -6446,9 +6443,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q23",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 23 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 23 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p07.webp"
+      "img/papers/2014/q23.webp"
     ],
     "options": {
       "A": "A",
@@ -6457,7 +6454,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (73% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (73% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 73
@@ -6469,9 +6466,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q24",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 24 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 24 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p08.webp"
+      "img/papers/2014/q24.webp"
     ],
     "options": {
       "A": "A",
@@ -6480,7 +6477,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (92% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (92% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 92
@@ -6492,9 +6489,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q25",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 25 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 25 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p08.webp"
+      "img/papers/2014/q25.webp"
     ],
     "options": {
       "A": "A",
@@ -6503,7 +6500,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (98% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (98% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 98
@@ -6515,9 +6512,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q26",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 26 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 26 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p08.webp"
+      "img/papers/2014/q26.webp"
     ],
     "options": {
       "A": "A",
@@ -6526,7 +6523,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 78
@@ -6538,9 +6535,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q27",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 27 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 27 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p09.webp"
+      "img/papers/2014/q27.webp"
     ],
     "options": {
       "A": "A",
@@ -6549,7 +6546,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 77
@@ -6561,9 +6558,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q28",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 28 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 28 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p09.webp"
+      "img/papers/2014/q28.webp"
     ],
     "options": {
       "A": "A",
@@ -6572,7 +6569,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 77
@@ -6584,9 +6581,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q29",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 29 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 29 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p09.webp"
+      "img/papers/2014/q29.webp"
     ],
     "options": {
       "A": "A",
@@ -6595,7 +6592,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (78% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 78
@@ -6607,9 +6604,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q30",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 30 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 30 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p10.webp"
+      "img/papers/2014/q30.webp"
     ],
     "options": {
       "A": "A",
@@ -6618,7 +6615,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (86% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (86% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 86
@@ -6630,9 +6627,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q31",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 31 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 31 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p10.webp"
+      "img/papers/2014/q31.webp"
     ],
     "options": {
       "A": "A",
@@ -6641,7 +6638,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (58% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (58% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 58
@@ -6653,9 +6650,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q32",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 32 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 32 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p10.webp"
+      "img/papers/2014/q32.webp"
     ],
     "options": {
       "A": "A",
@@ -6664,7 +6661,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (67% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (67% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 67
@@ -6676,9 +6673,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q33",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 33 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 33 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p10.webp"
+      "img/papers/2014/q33.webp"
     ],
     "options": {
       "A": "A",
@@ -6687,7 +6684,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (70% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (70% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 70
@@ -6699,9 +6696,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q34",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 34 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 34 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p11.webp"
+      "img/papers/2014/q34.webp"
     ],
     "options": {
       "A": "A",
@@ -6710,7 +6707,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B (89% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B (89% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 89
@@ -6722,9 +6719,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q35",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 35 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 35 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p11.webp"
+      "img/papers/2014/q35.webp"
     ],
     "options": {
       "A": "A",
@@ -6733,7 +6730,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (83% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (83% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 83
@@ -6745,9 +6742,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q36",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 36 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 36 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p11.webp"
+      "img/papers/2014/q36.webp"
     ],
     "options": {
       "A": "A",
@@ -6756,7 +6753,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (77% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 77
@@ -6768,9 +6765,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q37",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 37 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 37 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p12.webp"
+      "img/papers/2014/q37.webp"
     ],
     "options": {
       "A": "A",
@@ -6779,7 +6776,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D (46% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D (46% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 46
@@ -6791,9 +6788,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q38",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 38 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 38 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p12.webp"
+      "img/papers/2014/q38.webp"
     ],
     "options": {
       "A": "A",
@@ -6802,7 +6799,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (86% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (86% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 86
@@ -6814,9 +6811,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q39",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 39 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 39 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p13.webp"
+      "img/papers/2014/q39.webp"
     ],
     "options": {
       "A": "A",
@@ -6825,7 +6822,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C (36% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C (36% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 36
@@ -6837,9 +6834,9 @@ export const QUESTIONS = [
     "source": "2014 HKDSE · P1 Sec A Q40",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 40 on the 2014 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2014 HKDSE Question 40 below (click to zoom full size).",
     "images": [
-      "img/papers/2014/p13.webp"
+      "img/papers/2014/q40.webp"
     ],
     "options": {
       "A": "A",
@@ -6848,7 +6845,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A (46% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A (46% of HKDSE candidates answered correctly) — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc",
     "pctCorrect": 46
@@ -6860,9 +6857,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2013 HKDSE Paper 1 Section A page below (refer to the attached 2013 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2013/p00.webp",
+      "img/papers/2013/q01.webp",
       "img/papers/2013/map.webp"
     ],
     "options": {
@@ -6872,7 +6869,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -6883,9 +6880,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2013 HKDSE Paper 1 Section A page below (refer to the attached 2013 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2013/p00.webp",
+      "img/papers/2013/q02.webp",
       "img/papers/2013/map.webp"
     ],
     "options": {
@@ -6895,7 +6892,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -6906,9 +6903,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2013 HKDSE Paper 1 Section A page below (refer to the attached 2013 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2013/p00.webp",
+      "img/papers/2013/q03.webp",
       "img/papers/2013/map.webp"
     ],
     "options": {
@@ -6918,7 +6915,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -6929,9 +6926,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2013 HKDSE Paper 1 Section A page below (refer to the attached 2013 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2013/p00.webp",
+      "img/papers/2013/q04.webp",
       "img/papers/2013/map.webp"
     ],
     "options": {
@@ -6941,7 +6938,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -6952,9 +6949,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2013 HKDSE Paper 1 Section A page below (refer to the attached 2013 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2013/p00.webp",
+      "img/papers/2013/q05.webp",
       "img/papers/2013/map.webp"
     ],
     "options": {
@@ -6964,7 +6961,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -6975,9 +6972,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q6",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 6 on the 2013 HKDSE Paper 1 Section A page below (refer to the attached 2013 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 6 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2013/p01.webp",
+      "img/papers/2013/q06.webp",
       "img/papers/2013/map.webp"
     ],
     "options": {
@@ -6987,7 +6984,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -6998,9 +6995,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q7",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 7 on the 2013 HKDSE Paper 1 Section A page below (refer to the attached 2013 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 7 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2013/p01.webp",
+      "img/papers/2013/q07.webp",
       "img/papers/2013/map.webp"
     ],
     "options": {
@@ -7010,7 +7007,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7021,9 +7018,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q8",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 8 on the 2013 HKDSE Paper 1 Section A page below (refer to the attached 2013 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 8 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2013/p01.webp",
+      "img/papers/2013/q08.webp",
       "img/papers/2013/map.webp"
     ],
     "options": {
@@ -7033,7 +7030,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7044,9 +7041,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q9",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 9 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p02.webp"
+      "img/papers/2013/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -7055,7 +7052,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7066,9 +7063,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q10",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 10 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p02.webp"
+      "img/papers/2013/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -7077,7 +7074,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7088,9 +7085,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q11",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 11 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 11 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p03.webp"
+      "img/papers/2013/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -7099,7 +7096,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7110,9 +7107,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q12",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 12 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 12 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p03.webp"
+      "img/papers/2013/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -7121,7 +7118,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7132,9 +7129,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q13",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 13 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 13 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p03.webp"
+      "img/papers/2013/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -7143,7 +7140,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7154,9 +7151,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q14",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 14 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p04.webp"
+      "img/papers/2013/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -7165,7 +7162,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7176,9 +7173,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q15",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 15 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p04.webp"
+      "img/papers/2013/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -7187,7 +7184,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7198,9 +7195,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q16",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 16 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p05.webp"
+      "img/papers/2013/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -7209,7 +7206,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7220,9 +7217,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q17",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 17 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p05.webp"
+      "img/papers/2013/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -7231,7 +7228,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7242,9 +7239,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q18",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 18 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 18 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p05.webp"
+      "img/papers/2013/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -7253,7 +7250,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7264,9 +7261,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q19",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 19 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 19 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p06.webp"
+      "img/papers/2013/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -7275,7 +7272,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7286,9 +7283,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q20",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 20 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p06.webp"
+      "img/papers/2013/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -7297,7 +7294,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7308,9 +7305,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q21",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 21 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 21 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p06.webp"
+      "img/papers/2013/q21.webp"
     ],
     "options": {
       "A": "A",
@@ -7319,7 +7316,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7330,9 +7327,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q22",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 22 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 22 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p07.webp"
+      "img/papers/2013/q22.webp"
     ],
     "options": {
       "A": "A",
@@ -7341,7 +7338,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7352,9 +7349,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q23",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 23 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 23 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p07.webp"
+      "img/papers/2013/q23.webp"
     ],
     "options": {
       "A": "A",
@@ -7363,7 +7360,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7374,9 +7371,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q24",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 24 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 24 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p07.webp"
+      "img/papers/2013/q24.webp"
     ],
     "options": {
       "A": "A",
@@ -7385,7 +7382,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7396,9 +7393,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q25",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 25 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 25 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p08.webp"
+      "img/papers/2013/q25.webp"
     ],
     "options": {
       "A": "A",
@@ -7407,7 +7404,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7418,9 +7415,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q26",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 26 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 26 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p08.webp"
+      "img/papers/2013/q26.webp"
     ],
     "options": {
       "A": "A",
@@ -7429,7 +7426,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7440,9 +7437,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q27",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 27 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 27 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p09.webp"
+      "img/papers/2013/q27.webp"
     ],
     "options": {
       "A": "A",
@@ -7451,7 +7448,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7462,9 +7459,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q28",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 28 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 28 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p09.webp"
+      "img/papers/2013/q28.webp"
     ],
     "options": {
       "A": "A",
@@ -7473,7 +7470,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7484,9 +7481,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q29",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 29 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 29 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p09.webp"
+      "img/papers/2013/q29.webp"
     ],
     "options": {
       "A": "A",
@@ -7495,7 +7492,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7506,9 +7503,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q30",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 30 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 30 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p09.webp"
+      "img/papers/2013/q30.webp"
     ],
     "options": {
       "A": "A",
@@ -7517,7 +7514,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7528,9 +7525,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q31",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 31 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 31 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p10.webp"
+      "img/papers/2013/q31.webp"
     ],
     "options": {
       "A": "A",
@@ -7539,7 +7536,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7550,9 +7547,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q32",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 32 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 32 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p10.webp"
+      "img/papers/2013/q32.webp"
     ],
     "options": {
       "A": "A",
@@ -7561,7 +7558,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7572,9 +7569,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q33",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 33 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 33 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p10.webp"
+      "img/papers/2013/q33.webp"
     ],
     "options": {
       "A": "A",
@@ -7583,7 +7580,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7594,9 +7591,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q34",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 34 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 34 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p11.webp"
+      "img/papers/2013/q34.webp"
     ],
     "options": {
       "A": "A",
@@ -7605,7 +7602,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7616,9 +7613,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q35",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 35 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 35 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p11.webp"
+      "img/papers/2013/q35.webp"
     ],
     "options": {
       "A": "A",
@@ -7627,7 +7624,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7638,9 +7635,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q36",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 36 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 36 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p12.webp"
+      "img/papers/2013/q36.webp"
     ],
     "options": {
       "A": "A",
@@ -7649,7 +7646,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7660,9 +7657,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q37",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 37 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 37 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p12.webp"
+      "img/papers/2013/q37.webp"
     ],
     "options": {
       "A": "A",
@@ -7671,7 +7668,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7682,9 +7679,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q38",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 38 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 38 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p13.webp"
+      "img/papers/2013/q38.webp"
     ],
     "options": {
       "A": "A",
@@ -7693,7 +7690,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7704,9 +7701,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q39",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 39 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 39 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p13.webp"
+      "img/papers/2013/q39.webp"
     ],
     "options": {
       "A": "A",
@@ -7715,7 +7712,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7726,9 +7723,9 @@ export const QUESTIONS = [
     "source": "2013 HKDSE · P1 Sec A Q40",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 40 on the 2013 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2013 HKDSE Question 40 below (click to zoom full size).",
     "images": [
-      "img/papers/2013/p14.webp"
+      "img/papers/2013/q40.webp"
     ],
     "options": {
       "A": "A",
@@ -7737,7 +7734,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the HOKSI Education verified key table. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7748,9 +7745,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q1",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 1 on the 2012 HKDSE Paper 1 Section A page below (refer to the attached 2012 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 1 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2012/p00.webp",
+      "img/papers/2012/q01.webp",
       "img/papers/2012/map.webp"
     ],
     "options": {
@@ -7760,7 +7757,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7771,9 +7768,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q2",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 2 on the 2012 HKDSE Paper 1 Section A page below (refer to the attached 2012 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 2 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2012/p00.webp",
+      "img/papers/2012/q02.webp",
       "img/papers/2012/map.webp"
     ],
     "options": {
@@ -7783,7 +7780,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7794,9 +7791,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q3",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 3 on the 2012 HKDSE Paper 1 Section A page below (refer to the attached 2012 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 3 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2012/p00.webp",
+      "img/papers/2012/q03.webp",
       "img/papers/2012/map.webp"
     ],
     "options": {
@@ -7806,7 +7803,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7817,9 +7814,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q4",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 4 on the 2012 HKDSE Paper 1 Section A page below (refer to the attached 2012 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 4 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2012/p00.webp",
+      "img/papers/2012/q04.webp",
       "img/papers/2012/map.webp"
     ],
     "options": {
@@ -7829,7 +7826,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7840,9 +7837,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q5",
     "issue": "MAP",
     "skill": "Map & Fieldwork Skills",
-    "stem": "Answer Question 5 on the 2012 HKDSE Paper 1 Section A page below (refer to the attached 2012 Map Extract — click either image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 5 using the attached colour Map Extract (click either image to zoom full size).",
     "images": [
-      "img/papers/2012/p01.webp",
+      "img/papers/2012/q05.webp",
       "img/papers/2012/map.webp"
     ],
     "options": {
@@ -7852,7 +7849,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7863,9 +7860,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q6",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 6 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 6 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p02.webp"
+      "img/papers/2012/q06.webp"
     ],
     "options": {
       "A": "A",
@@ -7874,7 +7871,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7885,9 +7882,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q7",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 7 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 7 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p02.webp"
+      "img/papers/2012/q07.webp"
     ],
     "options": {
       "A": "A",
@@ -7896,7 +7893,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7907,9 +7904,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q8",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 8 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 8 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p03.webp"
+      "img/papers/2012/q08.webp"
     ],
     "options": {
       "A": "A",
@@ -7918,7 +7915,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7929,9 +7926,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q9",
     "issue": "C1",
     "skill": "Physical Processes",
-    "stem": "Answer Question 9 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 9 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p03.webp"
+      "img/papers/2012/q09.webp"
     ],
     "options": {
       "A": "A",
@@ -7940,7 +7937,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7951,9 +7948,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q10",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 10 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 10 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p04.webp"
+      "img/papers/2012/q10.webp"
     ],
     "options": {
       "A": "A",
@@ -7962,7 +7959,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7973,9 +7970,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q11",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 11 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 11 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p04.webp"
+      "img/papers/2012/q11.webp"
     ],
     "options": {
       "A": "A",
@@ -7984,7 +7981,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -7995,9 +7992,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q12",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 12 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 12 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p04.webp"
+      "img/papers/2012/q12.webp"
     ],
     "options": {
       "A": "A",
@@ -8006,7 +8003,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8017,9 +8014,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q13",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 13 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 13 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p05.webp"
+      "img/papers/2012/q13.webp"
     ],
     "options": {
       "A": "A",
@@ -8028,7 +8025,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8039,9 +8036,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q14",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 14 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 14 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p05.webp"
+      "img/papers/2012/q14.webp"
     ],
     "options": {
       "A": "A",
@@ -8050,7 +8047,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8061,9 +8058,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q15",
     "issue": "C2",
     "skill": "Physical Processes",
-    "stem": "Answer Question 15 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 15 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p06.webp"
+      "img/papers/2012/q15.webp"
     ],
     "options": {
       "A": "A",
@@ -8072,7 +8069,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8083,9 +8080,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q16",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 16 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 16 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p06.webp"
+      "img/papers/2012/q16.webp"
     ],
     "options": {
       "A": "A",
@@ -8094,7 +8091,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8105,9 +8102,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q17",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 17 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 17 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p07.webp"
+      "img/papers/2012/q17.webp"
     ],
     "options": {
       "A": "A",
@@ -8116,7 +8113,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8127,9 +8124,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q18",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 18 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 18 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p07.webp"
+      "img/papers/2012/q18.webp"
     ],
     "options": {
       "A": "A",
@@ -8138,7 +8135,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8149,9 +8146,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q19",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 19 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 19 using the shared stimulus and question below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p07.webp"
+      "img/papers/2012/q19.webp"
     ],
     "options": {
       "A": "A",
@@ -8160,7 +8157,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8171,9 +8168,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q20",
     "issue": "C3",
     "skill": "Location & Decision-making",
-    "stem": "Answer Question 20 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 20 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p08.webp"
+      "img/papers/2012/q20.webp"
     ],
     "options": {
       "A": "A",
@@ -8182,7 +8179,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8193,9 +8190,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q21",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 21 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 21 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p08.webp"
+      "img/papers/2012/q21.webp"
     ],
     "options": {
       "A": "A",
@@ -8204,7 +8201,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8215,9 +8212,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q22",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 22 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 22 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p08.webp"
+      "img/papers/2012/q22.webp"
     ],
     "options": {
       "A": "A",
@@ -8226,7 +8223,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8237,9 +8234,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q23",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 23 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 23 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p08.webp"
+      "img/papers/2012/q23.webp"
     ],
     "options": {
       "A": "A",
@@ -8248,7 +8245,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8259,9 +8256,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q24",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 24 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 24 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p09.webp"
+      "img/papers/2012/q24.webp"
     ],
     "options": {
       "A": "A",
@@ -8270,7 +8267,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8281,9 +8278,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q25",
     "issue": "C4",
     "skill": "Management & Decision-making",
-    "stem": "Answer Question 25 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 25 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p09.webp"
+      "img/papers/2012/q25.webp"
     ],
     "options": {
       "A": "A",
@@ -8292,7 +8289,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8303,9 +8300,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q26",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 26 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 26 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p09.webp"
+      "img/papers/2012/q26.webp"
     ],
     "options": {
       "A": "A",
@@ -8314,7 +8311,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8325,9 +8322,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q27",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 27 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 27 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p10.webp"
+      "img/papers/2012/q27.webp"
     ],
     "options": {
       "A": "A",
@@ -8336,7 +8333,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8347,9 +8344,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q28",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 28 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 28 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p10.webp"
+      "img/papers/2012/q28.webp"
     ],
     "options": {
       "A": "A",
@@ -8358,7 +8355,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8369,9 +8366,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q29",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 29 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 29 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p10.webp"
+      "img/papers/2012/q29.webp"
     ],
     "options": {
       "A": "A",
@@ -8380,7 +8377,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8391,9 +8388,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q30",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 30 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 30 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p11.webp"
+      "img/papers/2012/q30.webp"
     ],
     "options": {
       "A": "A",
@@ -8402,7 +8399,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8413,9 +8410,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q31",
     "issue": "C5",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 31 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 31 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p11.webp"
+      "img/papers/2012/q31.webp"
     ],
     "options": {
       "A": "A",
@@ -8424,7 +8421,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8435,9 +8432,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q32",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 32 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 32 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p11.webp"
+      "img/papers/2012/q32.webp"
     ],
     "options": {
       "A": "A",
@@ -8446,7 +8443,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8457,9 +8454,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q33",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 33 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 33 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p12.webp"
+      "img/papers/2012/q33.webp"
     ],
     "options": {
       "A": "A",
@@ -8468,7 +8465,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "D",
-    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: D — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8479,9 +8476,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q34",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 34 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 34 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p12.webp"
+      "img/papers/2012/q34.webp"
     ],
     "options": {
       "A": "A",
@@ -8490,7 +8487,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8501,9 +8498,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q35",
     "issue": "C6",
     "skill": "Human-Environment Interaction",
-    "stem": "Answer Question 35 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 35 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p12.webp"
+      "img/papers/2012/q35.webp"
     ],
     "options": {
       "A": "A",
@@ -8512,7 +8509,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8523,9 +8520,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q36",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 36 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 36 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p13.webp"
+      "img/papers/2012/q36.webp"
     ],
     "options": {
       "A": "A",
@@ -8534,7 +8531,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8545,9 +8542,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q37",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 37 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 37 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p13.webp"
+      "img/papers/2012/q37.webp"
     ],
     "options": {
       "A": "A",
@@ -8556,7 +8553,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "A",
-    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: A — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8567,9 +8564,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q38",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 38 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 38 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p13.webp"
+      "img/papers/2012/q38.webp"
     ],
     "options": {
       "A": "A",
@@ -8578,7 +8575,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8589,9 +8586,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q39",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 39 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 39 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p14.webp"
+      "img/papers/2012/q39.webp"
     ],
     "options": {
       "A": "A",
@@ -8600,7 +8597,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "B",
-    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: B — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },
@@ -8611,9 +8608,9 @@ export const QUESTIONS = [
     "source": "2012 HKDSE · P1 Sec A Q40",
     "issue": "C7",
     "skill": "Climate & Data Skills",
-    "stem": "Answer Question 40 on the 2012 HKDSE Paper 1 Section A page below (click the image to zoom full size).",
+    "stem": "Answer 2012 HKDSE Question 40 below (click to zoom full size).",
     "images": [
-      "img/papers/2012/p14.webp"
+      "img/papers/2012/q40.webp"
     ],
     "options": {
       "A": "A",
@@ -8622,7 +8619,7 @@ export const QUESTIONS = [
       "D": "D"
     },
     "answer": "C",
-    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this scanned page item; compare your working with the source figure above.",
+    "explanation": "Verified answer: C — checked against the official HKEAA Marking Scheme. Written step-by-step commentary has not been transcribed for this question; compare your working with the source figure above.",
     "explanationGeneric": true,
     "schemeUrl": "https://hoksiresources.com/en/articles/hkdse-geo-suggested-solutions-to-past-papers-all-year-mc"
   },

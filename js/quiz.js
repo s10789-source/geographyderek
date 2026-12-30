@@ -1,5 +1,5 @@
 import { el, icon, toast } from "./ui.js?v=2";
-import { QUESTIONS } from "./data/questions.js?v=2";
+import { QUESTIONS } from "./data/questions.js?v=3";
 import { PAPER_SETS } from "./data/papers.js?v=2";
 import { ALL_ISSUES, ISSUE_MAP } from "./syllabus.js?v=2";
 import { loadState, addAttempt, getMistakeIds, toggleLike } from "./store.js?v=2";
@@ -46,10 +46,15 @@ export function renderQuestionCard(q, idx, { selected, locked, onSelect, liked }
 
   if (Array.isArray(q.images) && q.images.length) {
     stemBox.append(el("div", { class: "q-images", "aria-label": "Source paper images" }, q.images.map((src, imageIdx) => {
-      const label = `Source image ${imageIdx + 1}${q.images.length > 1 ? ` of ${q.images.length}` : ""} — open full size`;
+      const isMap = /\/map\.webp(\?|$)/.test(src);
+      const label = isMap
+        ? "Colour Map Extract — open full size"
+        : q.images.length > 1
+        ? `Question ${q.qNum || imageIdx + 1} — open full size`
+        : "Question image — open full size";
       return el("figure", { class: "q-image" }, [
         el("a", { href: src, target: "_blank", rel: "noopener noreferrer", "aria-label": label }, [
-          el("img", { src, alt: `Scanned source paper question or figure, image ${imageIdx + 1}`, loading: "lazy", decoding: "async" }),
+          el("img", { src, alt: isMap ? `${q.year} HKDSE colour Map Extract` : `${q.source || "HKDSE Geography"} cropped question`, loading: "lazy", decoding: "async" }),
         ]),
         el("figcaption", {}, el("a", { href: src, target: "_blank", rel: "noopener noreferrer" }, label)),
       ]);
